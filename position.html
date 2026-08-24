@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Position properties</title>
+  <style>
+    .container {
+      height: 1000px;
+      width: 100%;
+      border: 2px solid rgb(0, 0, 0);
+    }
+
+    img {
+      height: 300px;
+      width: 300px;
+    }
+
+    .first {
+      position: static;
+      top: 20px;
+      left: 30px;
+    }
+
+    .second {
+      position: relative;
+      top: 100px;
+      left: 30px;
+    }
+
+    .third {
+      position: absolute;
+      top: 20px;
+      left: 800px;
+    }
+
+    .fourth {
+      position: fixed;
+      top: 20px;
+      left: 500px;
+    }
+
+    .fifth {
+      position: sticky;
+      top: 200px;
+      left: 30px;
+    }
+
+    .container2 {
+      height: 1000px;
+      width: 100%;
+      border: 2px solid rgb(0, 0, 0);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <img src="i1.jpg" alt="image" class="first">
+    <img src="i2.jpg" alt="image" class="second">
+    <img src="i3.jpg" alt="image" class="third">
+    <img src="i4.jpg" alt="image" class="fourth">
+    <img src="image.jpg" alt="image" class="fifth">
+
+  </div>
+  <div class="container2">
+
+  </div>
+</body>
+
+</html>

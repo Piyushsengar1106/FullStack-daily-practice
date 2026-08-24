@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio page</title>
+  <style>
+    :root {
+      --ink: #1c1c1c;
+      --bg: #b0acac;
+      --line: #f7b3b3;
+      --accent: #dce0de;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: var(--ink);
+      background-color: var(--bg);
+      line-height: 1.6;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: var(--ink);
+      color: azure;
+      flex-wrap: wrap;
+      padding: 20px 40px;
+
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.6rem;
+    }
+
+    header p {
+      margin: 2px 0 0;
+      font-size: 0.8rem;
+      color: aqua
+    }
+
+    nav a {
+      color: aquamarine;
+      text-decoration: none;
+      margin-left: 20px;
+      padding: 5px;
+
+    }
+
+    nav a:hover {
+      background-color: var(--accent);
+      color: #1c1c1c;
+
+    }
+
+    main {
+      max-width: fit-content;
+      margin: 0 auto;
+      padding: 30px 20px;
+
+    }
+
+    figure {
+      text-align: center;
+
+    }
+
+    figure img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      border: 5px solid var(--line);
+      object-fit: contain;
+    }
+
+    figcaption {
+      color: #1c1c1c;
+      font-style: italic;
+      margin-top: 10px;
+    }
+
+    ul.skills {
+      display: flex;
+      list-style: none;
+      gap: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+
+    <div>
+      <h1>Hii Everyone.</h1>
+      <p>Frontent Developer</p>
+    </div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+
+    <section id="about">
+      <h2>About me</h2>
+      <figure>
+        <img src="" alt="">
+        <figcaption># I love website deveplopment</figcaption>
+      </figure>
+      <p>I am frontend developer who like to make modern and responsive websites </p>
+    </section>
+    <section id="skills">
+
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JS</li>
+        <li>react</li>
+      </ul>
+
+    </section>
+    <section id="projects">
+      <h2>Projects</h2>
+      <article>
+        <h4>Reasturant website</h4>
+        <p>A menu and reservation page</p>
+      </article>
+      <article>
+        <h4>College event website</h4>
+        <p>A wedsite for college event</p>
+      </article>
+
+    </section>
+    <section id="education">
+      <h2>Education</h2>
+
+
+    </section>
+
+  </main>
+  <footer>
+
+  </footer>
+</body>
+
+</html>
