@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Greeting Card</title>
+  <style>
+    .container {
+      width: 100%;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+
+    }
+
+    .card {
+      width: 400px;
+      height: 300px;
+      transform-style: preserve-3d;
+
+
+    }
+
+    .message {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 30px;
+      font-family: 'Courier New', Courier, monospace;
+      background-color: #eb4c4c;
+
+
+    }
+
+    .gate {
+      position: absolute;
+      top: 0;
+      width: 50%;
+      height: 100%;
+      /* background-color: #ccc; */
+      background: conic-gradient(rgb(232, 145, 145) 0deg 90deg, rgb(26, 169, 230)90deg 180deg, rgb(89, 227, 160), rgb(202, 143, 222));
+      background-size: 50px 50px;
+      border: 2px solid #000;
+      transition: all 3s;
+
+    }
+
+    .left {
+      left: 0;
+      transform-origin: left;
+    }
+
+    .right {
+      right: 0;
+      transform-origin: right;
+    }
+
+    .card:hover .left {
+      transform: rotateY(-120deg);
+    }
+
+    .card:hover .right {
+      transform: rotateY(120deg);
+    }
+  </style>
+</head>
+
+<body>
+  <div class='container'>
+    <div class="card">
+      <div class="message">Happy Birthday!</div>
+      <div class="gate left"></div>
+      <div class="gate right"></div>
+    </div>
+  </div>
+</body>
+
+</html>
